@@ -1,0 +1,5 @@
+﻿sample_type,cost_cny,approx_usd,covers,notes,source
+white undyed sample,300,40,pattern development and size grading and materials and sewing,physical sample before bulk,https://alviralingerie.com/llms.txt
+dyed sample,600,85,pattern development and size grading and dyed fabric and colour matching and sewing,same sample in the client's colour,https://alviralingerie.com/llms.txt
+sample with new cup mould,3000,420,new cup mould and materials and engineer's work and sewing of the finished sample,mould stays exclusive to the client's design,https://alviralingerie.com/llms.txt
+international courier DHL,billed separately,,shipping of the sample,not included in the sample fee,https://alviralingerie.com/llms.txt

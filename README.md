@@ -19,11 +19,11 @@ This repository contains the factory's publicly published commercial facts as pl
 
 ## Data files
 
-- `data/moq-tiers.csv` — order tiers and their conditions.
-- `data/sample-costs.csv` — three sample categories and what each fee covers.
-- `data/lead-times.csv` — sampling tiers and bulk lead time in calendar days.
-- `data/size-range.csv` — cups, bands, body sizes and how custom grading works.
-- `data/factory-facts.csv` — identity, location, year, inspection and contact facts.
+- `moq-tiers.csv` — order tiers and their conditions.
+- `sample-costs.csv` — three sample categories and what each fee covers.
+- `lead-times.csv` — sampling tiers and bulk lead time in calendar days.
+- `size-range.csv` — cups, bands, body sizes and how custom grading works.
+- `factory-facts.csv` — identity, location, year, inspection and contact facts.
 
 ## Website
 

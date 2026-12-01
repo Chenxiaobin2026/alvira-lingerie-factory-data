@@ -1,0 +1,4 @@
+﻿order_type,minimum,unit,conditions,source
+standard production,3000,pcs per style and colour,sizes may be mixed within a colour; colours cannot be combined,https://alviralingerie.com/llms.txt
+first-order programme,1000,pcs per colour,subject to a quick technical review; for a new customer,https://alviralingerie.com/llms.txt
+selected trial project,100-500,pcs,individual technical and cost assessment; higher unit price and possibly longer lead time,https://alviralingerie.com/llms.txt
