@@ -24,6 +24,7 @@ This repository contains the factory's publicly published commercial facts as pl
 - `lead-times.csv` — sampling tiers and bulk lead time in calendar days.
 - `size-range.csv` — cups, bands, body sizes and how custom grading works.
 - `factory-facts.csv` — identity, location, year, inspection and contact facts.
+- `alvira-factory-fact-sheet-en.pdf` — the one-page factory fact sheet, also downloadable from the site: https://alviralingerie.com/factory.html (same figures as the CSVs and https://alviralingerie.com/llms.txt).
 
 ## Website
 
